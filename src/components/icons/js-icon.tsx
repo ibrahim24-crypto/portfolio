@@ -10,7 +10,7 @@ export function JsIcon(props: SVGProps<SVGSVGElement>) {
       )}
       style={{ width: props.width, height: props.height }}
     >
-      <span className="text-xl">JS</span>
+      <span className="text-xl">()</span>
     </div>
   );
 }
