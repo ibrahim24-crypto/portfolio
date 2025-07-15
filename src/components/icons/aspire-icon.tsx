@@ -23,7 +23,7 @@ export function AspireIcon(props: SVGProps<SVGSVGElement>) {
           style={{
             opacity: 1,
           }}
-          fill="#FFFFFF"
+          className="fill-current text-card"
           d="M -0.5,-0.5 C 61.8333,-0.5 124.167,-0.5 186.5,-0.5C 186.5,76.1667 186.5,152.833 186.5,229.5C 124.167,229.5 61.8333,229.5 -0.5,229.5C -0.5,152.833 -0.5,76.1667 -0.5,-0.5 Z"
         />
       </g>
