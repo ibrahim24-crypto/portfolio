@@ -5,7 +5,7 @@ export function JsIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <div
       className={cn(
-        "flex items-center justify-center rounded-md bg-yellow-400 font-bold text-black",
+        "flex items-center justify-center rounded-md font-bold text-primary",
         props.className
       )}
       style={{ width: props.width, height: props.height }}
