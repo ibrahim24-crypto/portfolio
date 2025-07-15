@@ -4,13 +4,14 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
+import { BlenderIcon } from '@/components/icons/blender-icon';
+import { AspireIcon } from '@/components/icons/aspire-icon';
+import { JsIcon } from '@/components/icons/js-icon';
 import { 
   ArrowUpRight, 
   Code, 
   Paintbrush, 
-  Blend, 
   Cuboid, 
-  PenTool, 
   BrainCircuit, 
   Users, 
   Briefcase,
@@ -24,10 +25,10 @@ import type { LucideIcon } from 'lucide-react';
 const technicalSkills = [
   { name: 'HTML', icon: Code },
   { name: 'CSS', icon: Paintbrush },
-  { name: 'JavaScript', icon: Code },
-  { name: 'Blender', icon: Blend },
+  { name: 'JavaScript', icon: JsIcon },
+  { name: 'Blender', icon: BlenderIcon },
   { name: 'Rhino 3D', icon: Cuboid },
-  { name: 'Vectric Aspire', icon: PenTool },
+  { name: 'Vectric Aspire', icon: AspireIcon },
 ];
 
 const softSkills = [
